@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#3b2207" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)" />
+  <rect x="840" y="100" width="200" height="260" rx="24" fill="#ffffff1f" />
+  <text x="90" y="290" fill="#ffffff" font-family="Arial, sans-serif" font-size="84" font-weight="700">RELIC HUNTERS</text>
+  <text x="90" y="365" fill="#fff2da" font-family="Arial, sans-serif" font-size="34">Lost temples and hidden artifacts</text>
+</svg>

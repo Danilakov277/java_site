@@ -30,6 +30,9 @@ public class GameRequest {
     @Max(2100)
     private Integer releaseYear;
 
+    @Size(max = 1000)
+    private String imageUrl;
+
     @NotNull
     @Min(0)
     private Integer stockQuantity;

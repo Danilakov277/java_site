@@ -18,5 +18,6 @@ public class GameResponse {
     private BigDecimal price;
     private String genre;
     private Integer releaseYear;
+    private String imageUrl;
     private Integer stockQuantity;
 }

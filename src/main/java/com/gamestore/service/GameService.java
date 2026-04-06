@@ -46,6 +46,7 @@ public class GameService {
         game.setPrice(request.getPrice());
         game.setGenre(request.getGenre());
         game.setReleaseYear(request.getReleaseYear());
+        game.setImageUrl(request.getImageUrl());
         game.setStockQuantity(request.getStockQuantity());
         return toResponse(gameRepository.save(game));
     }
@@ -66,6 +67,7 @@ public class GameService {
                 .price(game.getPrice())
                 .genre(game.getGenre())
                 .releaseYear(game.getReleaseYear())
+                .imageUrl(game.getImageUrl())
                 .stockQuantity(game.getStockQuantity())
                 .build();
     }
@@ -77,6 +79,7 @@ public class GameService {
                 .price(request.getPrice())
                 .genre(request.getGenre())
                 .releaseYear(request.getReleaseYear())
+                .imageUrl(request.getImageUrl())
                 .stockQuantity(request.getStockQuantity())
                 .build();
     }

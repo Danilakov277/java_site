@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0b1022" />
+      <stop offset="100%" stop-color="#f43f5e" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)" />
+  <path d="M0 450 C220 390 340 500 510 450 C700 395 780 250 1200 290" fill="none" stroke="#ffffff3a" stroke-width="28" />
+  <text x="90" y="290" fill="#ffffff" font-family="Arial, sans-serif" font-size="84" font-weight="700">NIGHT CIRCUIT</text>
+  <text x="90" y="365" fill="#ffe4ea" font-family="Arial, sans-serif" font-size="34">Synthwave racing after dark</text>
+</svg>

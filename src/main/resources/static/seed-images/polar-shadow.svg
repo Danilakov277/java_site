@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#60a5fa" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)" />
+  <path d="M0 500 L180 420 L320 490 L470 390 L680 520 L930 410 L1200 500 L1200 630 L0 630 Z" fill="#ffffff22" />
+  <text x="90" y="270" fill="#ffffff" font-family="Arial, sans-serif" font-size="84" font-weight="700">POLAR SHADOW</text>
+  <text x="90" y="345" fill="#eaf4ff" font-family="Arial, sans-serif" font-size="34">Frozen survival in the far north</text>
+</svg>

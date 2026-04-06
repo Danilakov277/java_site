@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#220033" />
+      <stop offset="100%" stop-color="#ff5db1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)" />
+  <path d="M0 470 C220 360 400 560 660 420 C820 330 980 360 1200 250" fill="none" stroke="#ffffff44" stroke-width="24" />
+  <text x="90" y="290" fill="#ffffff" font-family="Arial, sans-serif" font-size="86" font-weight="700">NEON DRIFT</text>
+  <text x="90" y="365" fill="#ffe5f4" font-family="Arial, sans-serif" font-size="34">Midnight racing across megacities</text>
+</svg>

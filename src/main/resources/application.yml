@@ -17,8 +17,10 @@ app:
     secret: ${JWT_SECRET:0123456789012345678901234567890123456789012345678901234567890123}
     expiration-ms: 86400000
   seed-admin: true
+  seed-games: true
   seed-admin-username: admin
   seed-admin-password: admin123
+  uploads-dir: ${UPLOADS_DIR:uploads}
 
 server:
   port: 8080

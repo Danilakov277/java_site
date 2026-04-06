@@ -1,4 +1,10 @@
-import type { AuthPayload, Game } from "./types";
+import type {
+  AuthPayload,
+  CheckoutPayloadItem,
+  CheckoutResponse,
+  Game,
+  UploadResponse,
+} from "./types";
 
 const AUTH_KEY = "gamestore_auth";
 const API_BASE = import.meta.env.VITE_API_BASE ?? "";
@@ -38,7 +44,8 @@ export async function api<T>(
 ): Promise<T> {
   const auth = loadAuth();
   const headers = new Headers(init?.headers);
-  if (!headers.has("Content-Type") && init?.body) {
+  const isFormData = init?.body instanceof FormData;
+  if (!headers.has("Content-Type") && init?.body && !isFormData) {
     headers.set("Content-Type", "application/json");
   }
   if (auth?.token) {
@@ -97,5 +104,21 @@ export function updateGame(id: number, body: Record<string, unknown>) {
 export function deleteGame(id: number) {
   return api<void>(`/api/games/${id}`, {
     method: "DELETE",
+  });
+}
+
+export function checkout(items: CheckoutPayloadItem[]) {
+  return api<CheckoutResponse>("/api/checkout", {
+    method: "POST",
+    body: JSON.stringify({ items }),
+  });
+}
+
+export function uploadGameImage(file: File) {
+  const body = new FormData();
+  body.append("file", file);
+  return api<UploadResponse>("/api/uploads/images", {
+    method: "POST",
+    body,
   });
 }

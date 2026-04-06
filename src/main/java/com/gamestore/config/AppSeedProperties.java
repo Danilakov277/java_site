@@ -12,6 +12,8 @@ import org.springframework.stereotype.Component;
 public class AppSeedProperties {
 
     private boolean seedAdmin = false;
+    private boolean seedGames = true;
     private String seedAdminUsername = "admin";
     private String seedAdminPassword = "admin123";
+    private String uploadsDir = "uploads";
 }

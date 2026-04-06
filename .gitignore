@@ -1,0 +1,4 @@
+uploads/
+target/
+frontend/node_modules/
+backend-*.log
